@@ -45,14 +45,10 @@ This repository contains a **customer churn prediction** project implemented in 
 - **Modeling 🤖** using a unified scikit-learn `Pipeline`
 - **Evaluation ✅** using 5-fold cross-validation (AUC / Recall / Accuracy) and a final test-set classification report
 
-> ملاحظة 🧠: الـ notebook هو المصدر الأساسي لكل الخطوات والنتائج.
-
 ---
 
 <a id="project-structure"></a>
 ## Project Structure 🗂️
-
-اضغط على أي عنصر 👇 علشان يودّيك للقسم الخاص بيه:
 
 - [`Dataset/` 🧩](#dataset) — training & testing CSV files
   - [`customer_churn_dataset-training-master.csv`](#dataset)
@@ -175,13 +171,11 @@ Then open `notebook.ipynb` 📒.
 
 ## Author ✍️
 
-- **Name**: Mohammed
+- **Name**: Mohammed Younis 
 
 ---
 
 ## Acknowledgements 🙏
 
-- **Internship 🏢**: _Add the company/organization name here_
-- **Mentors / Team 👥**: _Add names (or roles) of people who supported you_
-- **Special thanks 💛**: _Anyone else you want to mention_
-
+- **Internship 🏢**: [Uneeq Interns](https://www.linkedin.com/company/uneeq-interns/)
+- **Special thanks 💛**: [Mahmoud Refaey](https://www.linkedin.com/in/mahmoud-refaey-439ba5232/) - [Ahmed Elhfnawi](https://www.linkedin.com/in/ahmed-elhfnawi/)
